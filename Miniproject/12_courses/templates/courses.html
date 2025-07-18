@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="course-list">
+    {% for course in courses %}
+    <div class="course-card">
+        <h2>{{ course.title }}</h2>
+        <p>Instructor: {{ course.instructor }}</p>
+        <p>Duration: {{ course.duration }}</p>
+    </div>
+    {% endfor %}
+</section>
+{% endblock %}

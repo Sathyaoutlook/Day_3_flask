@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ event_name }} Countdown</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script>
+        function startCountdown(targetDate) {
+            const countdown = document.getElementById("countdown");
+            const eventTime = new Date(targetDate).getTime();
+
+            function updateTimer() {
+                const now = new Date().getTime();
+                const distance = eventTime - now;
+
+                if (distance <= 0) {
+                    countdown.innerHTML = "The event has started!";
+                    clearInterval(interval);
+                    return;
+                }
+
+                const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+                countdown.innerHTML = `${days}d ${hours}h ${minutes}m ${seconds}s`;
+            }
+
+            const interval = setInterval(updateTimer, 1000);
+        }
+
+        window.onload = function() {
+            const targetDate = "{{ event_date.isoformat() }}";
+            startCountdown(targetDate);
+        };
+    </script>
+</head>
+<body>
+    <div class="container">
+        <h1>{{ event_name }} Countdown</h1>
+        <div id="countdown">Loading...</div>
+    </div>
+</body>
+</html>

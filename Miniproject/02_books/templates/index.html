@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="book-list">
+    <h2>Books</h2>
+    <ul>
+        {% for book in books %}
+        <li><strong>{{ book.title }}</strong> by {{ book.author }}</li>
+        {% endfor %}
+    </ul>
+</section>
+{% endblock %}

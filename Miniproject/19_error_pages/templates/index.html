@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>Select a Profile</h2>
+<ul class="profile-list">
+    {% for profile in profiles %}
+    <li><a href="{{ url_for('show_profile', name=profile.name) }}">{{ profile.name }}</a></li>
+    {% endfor %}
+</ul>
+{% endblock %}

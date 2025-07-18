@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="team-container">
+    {% for member in members %}
+    <div class="member-card">
+        <img src="{{ url_for('static', filename='images/' ~ member.photo) }}" alt="{{ member.name }}">
+        <h3>{{ member.name }}</h3>
+        <p>{{ member.role }}</p>
+    </div>
+    {% endfor %}
+</section>
+{% endblock %}

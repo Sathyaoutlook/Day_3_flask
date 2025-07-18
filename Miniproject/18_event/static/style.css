@@ -1,0 +1,32 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+    text-align: center;
+}
+
+header, footer {
+    background-color: #222;
+    color: #fff;
+    padding: 15px;
+}
+
+.error-container {
+    margin-top: 100px;
+    padding: 20px;
+}
+
+.error-container h2 {
+    font-size: 36px;
+    color: #e74c3c;
+}
+
+.error-container p {
+    font-size: 18px;
+}
+
+.error-container a {
+    text-decoration: none;
+    color: #3498db;
+    font-weight: bold;
+}

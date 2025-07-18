@@ -1,0 +1,42 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #e0f7fa;
+    margin: 0;
+}
+
+header, footer {
+    background-color: #00796b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: #ffe082;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+.form-section, .weather-info {
+    width: 300px;
+    margin: 40px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 0 10px #aaa;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px;
+    background: #00796b;
+    color: white;
+    border: none;
+    cursor: pointer;
+}

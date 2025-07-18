@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="news-list">
+    {% for article in articles %}
+    <article class="news-card">
+        <h2>{{ article.title }}</h2>
+        <p>{{ article.summary }}</p>
+        <span class="source">Source: {{ article.source }}</span>
+    </article>
+    {% endfor %}
+</section>
+{% endblock %}

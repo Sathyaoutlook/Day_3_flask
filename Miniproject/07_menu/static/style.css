@@ -1,0 +1,31 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f9fbe7;
+    margin: 0;
+}
+
+header, footer {
+    background-color: #558b2f;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a {
+    color: #c5e1a5;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+.menu {
+    width: 600px;
+    margin: 40px auto;
+}
+
+.menu-item {
+    background: white;
+    margin-bottom: 15px;
+    padding: 15px;
+    border-left: 5px solid #8bc34a;
+    box-shadow: 0 0 8px #ccc;
+}

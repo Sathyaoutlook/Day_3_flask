@@ -1,0 +1,32 @@
+body {
+    font-family: 'Verdana', sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+}
+
+header, footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 25px;
+}
+
+nav a {
+    color: #ccc;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+.testimonial-list {
+    max-width: 800px;
+    margin: auto;
+    padding: 30px;
+}
+
+.testimonial {
+    background-color: #fff;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-left: 5px solid #ff7a59;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}

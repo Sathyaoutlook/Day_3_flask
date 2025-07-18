@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ title }}</title>
+</head>
+<body>
+    <h1>Hello {{ username }}!</h1>
+
+    {% if courses %}
+        <h2>Your Courses:</h2>
+        <ul>
+            {% for course in courses %}
+                <li>{{ loop.index }}. {{ course }}</li>
+            {% endfor %}
+        </ul>
+    {% else %}
+        <p>No courses available.</p>
+    {% endif %}
+
+    {% if logged_in %}
+        <p>Welcome back!</p>
+    {% else %}
+        <p>Please log in to continue.</p>
+    {% endif %}
+</body>
+</html>

@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="faq-container">
+    {% for faq in faqs %}
+    <div class="faq-item">
+        <h3>{{ faq.question }}</h3>
+        <p>{{ faq.answer }}</p>
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}

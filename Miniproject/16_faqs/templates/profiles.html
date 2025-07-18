@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="profile-container">
+    {% for user in users %}
+    <div class="profile-card">
+        <img src="{{ url_for('static', filename='images/' ~ user.image) }}" alt="{{ user.name }}">
+        <h3>{{ user.name }}</h3>
+        <p>{{ user.role }}</p>
+        <p>{{ user.location }}</p>
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}

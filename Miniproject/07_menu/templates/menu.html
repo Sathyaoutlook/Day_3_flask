@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="menu">
+    <h2>Our Delicious Menu</h2>
+    {% for item in menu %}
+        <div class="menu-item">
+            <h3>{{ item.name }}</h3>
+            <p><strong>Category:</strong> {{ item.category }}</p>
+            <p><strong>Price:</strong> {{ item.price }}</p>
+        </div>
+    {% endfor %}
+</section>
+{% endblock %}

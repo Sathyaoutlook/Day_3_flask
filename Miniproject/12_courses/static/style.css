@@ -1,0 +1,36 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    background-color: #f7f7f7;
+}
+
+header, footer {
+    background-color: #2d2d2d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav a {
+    color: #ccc;
+    margin: 0 15px;
+    text-decoration: none;
+}
+
+.course-list {
+    max-width: 900px;
+    margin: auto;
+    padding: 40px;
+}
+
+.course-card {
+    background: white;
+    margin-bottom: 20px;
+    padding: 25px;
+    border-left: 4px solid #00aaff;
+    box-shadow: 0 3px 4px rgba(0, 0, 0, 0.1);
+}
+
+.course-card h2 {
+    margin: 0 0 10px 0;
+}

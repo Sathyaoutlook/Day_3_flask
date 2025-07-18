@@ -1,0 +1,38 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8e1;
+    margin: 0;
+    padding: 0;
+}
+
+header, footer {
+    background-color: #ffb300;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+.blog-list {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.post {
+    background-color: #fff3e0;
+    border-left: 5px solid #ffa726;
+    padding: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.author {
+    color: #757575;
+    font-style: italic;
+}

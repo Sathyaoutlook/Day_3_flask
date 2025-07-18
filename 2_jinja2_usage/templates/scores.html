@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ title }}</title>
+</head>
+<body>
+    <h1>Score List - {{ today.strftime('%Y-%m-%d') }}</h1>
+
+    {% if scores %}
+        <ul>
+            {% for score in scores %}
+                <li>
+                    {{ loop.index }}. {{ score }}
+                    {% if score > 80 %}
+                        - <strong>Excellent</strong>
+                    {% endif %}
+                </li>
+            {% endfor %}
+        </ul>
+    {% else %}
+        <p>No scores to display.</p>
+    {% endif %}
+</body>
+</html>

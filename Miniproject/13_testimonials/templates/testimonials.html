@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="testimonial-list">
+    {% for feedback in feedbacks %}
+    <div class="testimonial">
+        <h2>{{ feedback.name }}</h2>
+        <p>"{{ feedback.message }}"</p>
+        <p>Rating: {{ feedback.rating }} ⭐</p>
+    </div>
+    {% endfor %}
+</section>
+{% endblock %}

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ title }}</title>
+</head>
+<body>
+    <h2>Product List with Tax</h2>
+    <ul>
+        {% for product in products %}
+        <li>
+            {{ product.name }} - ₹{{ product.price }}  
+            (Tax Included: ₹{{ product.price + (product.price * tax) | round(2) }})
+        </li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
